@@ -12,6 +12,8 @@ El objetivo principal es mostrar cómo separar las responsabilidades de una apli
 
 La aplicación permite introducir el título y la descripción de una tarea mediante un formulario y gestionar el estado de los datos utilizando **StateFlow**. Además se incluye el **@Preview** para tener una visualización previa de la UI(sin necesidad de ejecución)
 
+[LINK AL PROYECTO 04_TaskApp](https://cloud.educa.madrid.org/s/Ddw6WRQNgf8KLEJ)
+
 ---
 
 ## Estructura del proyecto
